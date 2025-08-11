@@ -1,0 +1,465 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #ffffff;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+header .logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #e51a24;
+}
+
+header .header-icons a {
+    font-size: 1em;
+    margin-left: 15px;
+    color: #333;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+header .header-icons a:hover {
+    background-color: #fce8e9;
+    color: #e51a24;
+}
+
+
+/* -- FORM ĐĂNG NHẬP / ĐĂNG KÝ -- */
+.form-container {
+    width: 100%;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+.form-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #e51a24;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.form-container input[type="submit"]:hover {
+    background-color: #c4161f;
+}
+
+.form-container p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-container a {
+    color: #e51a24;
+    font-weight: 500;
+}
+
+
+/* -- TAB DANH MỤC -- */
+.category-tabs {
+    display: flex;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.category-tabs a {
+    padding: 10px 15px;
+    font-weight: 500;
+    color: #666;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.category-tabs a.active,
+.category-tabs a:hover {
+    background-color: #e51a24;
+    color: #ffffff;
+}
+
+.category-tabs.with-images {
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.category-tabs.with-images a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    border: 1px solid #eee;
+    background-color: #fafafa;
+    border-radius: 8px;
+    text-align: center;
+}
+.category-tabs.with-images a:hover,
+.category-tabs.with-images a.active {
+    border-color: #e51a24;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    color: #e51a24;
+}
+.category-tabs.with-images img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+.category-tabs.with-images span {
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+
+/* -- KHU VỰC SẢN PHẨM -- */
+.product-section {
+    padding: 30px 0;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 1.4em;
+    font-weight: 700;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    text-align: center;
+}
+
+/* -- ĐÂY LÀ ĐOẠN CODE DUY NHẤT ĐỂ ĐỊNH DẠNG ẢNH SẢN PHẨM -- */
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 1.1em;
+    font-weight: 500;
+    margin-bottom: 8px;
+    min-height: 44px;
+}
+
+.product-card .price {
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.product-card .btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.product-card .btn-primary {
+    background-color: #e51a24;
+    color: #ffffff;
+    border: 1px solid #e51a24;
+    margin-bottom: 8px;
+}
+.product-card .btn-primary:hover {
+    background-color: #c4161f;
+}
+
+.product-card .btn-secondary {
+    background-color: #ffffff;
+    color: #e51a24;
+    border: 1px solid #e51a24;
+}
+.product-card .btn-secondary:hover {
+    background-color: #fce8e9;
+}
+
+
+/* CSS CHO TRANG QUẢN LÝ NGƯỜI DÙNG (ADMIN) */
+.header-nav {
+    display: flex;
+    gap: 20px;
+}
+.header-nav a {
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.header-nav a:hover {
+    background-color: #f0f0f0;
+}
+
+.admin-main {
+    padding: 20px 0;
+}
+
+.admin-main h1, .admin-main h2 {
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.admin-form {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.admin-form .form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.admin-form .form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-form label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.admin-form input[type="text"],
+.admin-form input[type="email"],
+.admin-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.admin-form input[type="submit"] {
+    background-color: #e51a24;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.admin-form input[type="submit"]:hover {
+    background-color: #c4161f;
+}
+
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.user-table th, .user-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+.user-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.user-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.user-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.btn-delete {
+    color: white;
+    background-color: #dc3545;
+    padding: 8px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+.btn-delete:hover {
+    background-color: #c82333;
+}
+/* -- CSS CHO TRANG ĐƠN HÀNG CỦA TÔI -- */
+.order-list {
+    margin-top: 20px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    padding: 20px;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.order-item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.order-item .order-details {
+    flex-grow: 1; /* Chiếm hết không gian còn lại */
+}
+
+.order-details h4 {
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.order-details p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.order-item .order-total {
+    text-align: right;
+    min-width: 120px;
+}
+
+.order-total span {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.order-total strong {
+    display: block;
+    font-size: 1.3em;
+    color: #e51a24;
+    font-weight: 700;
+}
+
+.order-item .btn {
+    padding: 10px 20px;
+    min-width: 120px;
+}
+/* -- CSS CHO TRANG TÀI XẾ -- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.dashboard-panel {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.dashboard-panel.full-width {
+    grid-column: 1 / -1; /* Panel chiếm toàn bộ chiều rộng */
+}
+
+.dashboard-panel h3 {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+}
+
+.map-placeholder {
+    width: 100%;
+    height: 350px;
+    background-color: #e9e9e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    border-radius: 5px;
+    font-size: 1.2em;
+}
